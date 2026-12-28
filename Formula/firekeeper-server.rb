@@ -5,20 +5,20 @@
 class FirekeeperServer < Formula
   desc "Dashboard server for Firekeeper transcripts"
   homepage "https://github.com/firekeeper-ai/firekeeper"
-  version "0.9.2"
+  version "0.9.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/firekeeper-ai/firekeeper-server-releases/releases/download/v0.9.2/firekeeper-server_0.9.2_darwin_amd64.tar.gz"
-      sha256 "5fa7cf3dd4ac21d5e3e839c9e78ffd94cee49d7317055783325b166cc312b444"
+      url "https://github.com/firekeeper-ai/firekeeper-server-releases/releases/download/v0.9.3/firekeeper-server_0.9.3_darwin_amd64.tar.gz"
+      sha256 "a9364c60cf7ece8a80e920e32b4d224ad14e628eec509b73dedac741c3ac53da"
 
       define_method(:install) do
         bin.install "firekeeper-server"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/firekeeper-ai/firekeeper-server-releases/releases/download/v0.9.2/firekeeper-server_0.9.2_darwin_arm64.tar.gz"
-      sha256 "f31b35def277fc31fc515e2f677696796d31154369c0a04236c808c9f27ad778"
+      url "https://github.com/firekeeper-ai/firekeeper-server-releases/releases/download/v0.9.3/firekeeper-server_0.9.3_darwin_arm64.tar.gz"
+      sha256 "9a94926f7b030e21cc71cf1e1fc1039ceff2a524a48d7b9ac2ebcbf1740ac553"
 
       define_method(:install) do
         bin.install "firekeeper-server"
@@ -28,15 +28,15 @@ class FirekeeperServer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/firekeeper-ai/firekeeper-server-releases/releases/download/v0.9.2/firekeeper-server_0.9.2_linux_amd64.tar.gz"
-      sha256 "2b7cb34a7fa2c1a3f67e47f722f8948852d4eeaa50a89c54e3a8fad96569bb80"
+      url "https://github.com/firekeeper-ai/firekeeper-server-releases/releases/download/v0.9.3/firekeeper-server_0.9.3_linux_amd64.tar.gz"
+      sha256 "f536aab166f8852c820bfc71fe3f99834189c171e6e168ee2a91d54e8669e553"
       define_method(:install) do
         bin.install "firekeeper-server"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/firekeeper-ai/firekeeper-server-releases/releases/download/v0.9.2/firekeeper-server_0.9.2_linux_arm64.tar.gz"
-      sha256 "4ec6870768e67dd48bde15b1f985c07e150a5344935f7650e3edb961e5f1ec24"
+      url "https://github.com/firekeeper-ai/firekeeper-server-releases/releases/download/v0.9.3/firekeeper-server_0.9.3_linux_arm64.tar.gz"
+      sha256 "20f2fd509cd43bed4a8ec434bd27c23ef850ede9fc11ab4ae2d7cbdfe16e04bc"
       define_method(:install) do
         bin.install "firekeeper-server"
       end
