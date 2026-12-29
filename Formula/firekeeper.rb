@@ -5,13 +5,13 @@
 class Firekeeper < Formula
   desc "Keyboard-driven terminal dashboard for monitoring coding-agent harnesses"
   homepage "https://github.com/firekeeper-ai/firekeeper"
-  version "0.21.0"
+  version "0.22.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/firekeeper-ai/firekeeper/releases/download/v0.21.0/firekeeper_0.21.0_darwin_amd64.tar.gz"
-      sha256 "79d535f707385c09f82ca3c4499d9addb38a3edb020411acff6bdfc16fd1039d"
+      url "https://github.com/firekeeper-ai/firekeeper/releases/download/v0.22.0/firekeeper_0.22.0_darwin_amd64.tar.gz"
+      sha256 "5924764fdf4865a82338cc7dc6c74f4587351cb108bab2f8ad093ab1004ec179"
 
       define_method(:install) do
         bin.install "firekeeper"
@@ -19,8 +19,8 @@ class Firekeeper < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/firekeeper-ai/firekeeper/releases/download/v0.21.0/firekeeper_0.21.0_darwin_arm64.tar.gz"
-      sha256 "4f5d3378fa42f5544636ae6f66c81568000acfa1064adb4f3655a88908ad6cab"
+      url "https://github.com/firekeeper-ai/firekeeper/releases/download/v0.22.0/firekeeper_0.22.0_darwin_arm64.tar.gz"
+      sha256 "2031f9c459107aac589cf221393241ce8d96440e210a231bd399fdb045323a97"
 
       define_method(:install) do
         bin.install "firekeeper"
@@ -31,16 +31,16 @@ class Firekeeper < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/firekeeper-ai/firekeeper/releases/download/v0.21.0/firekeeper_0.21.0_linux_amd64.tar.gz"
-      sha256 "94ef90c312981af5047600df1f0a9c1f72e1093547c44c6f48c00b7de01cd137"
+      url "https://github.com/firekeeper-ai/firekeeper/releases/download/v0.22.0/firekeeper_0.22.0_linux_amd64.tar.gz"
+      sha256 "685d6877d8eb6bd46fc9ffb3b02fe0662a454935c59152db071f090868106d9d"
       define_method(:install) do
         bin.install "firekeeper"
         bin.install_symlink "firekeeper" => "fk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/firekeeper-ai/firekeeper/releases/download/v0.21.0/firekeeper_0.21.0_linux_arm64.tar.gz"
-      sha256 "668d41afd5dfa0765e0f5f85ff3a859b36317c944b75e89ebf80a43221a61568"
+      url "https://github.com/firekeeper-ai/firekeeper/releases/download/v0.22.0/firekeeper_0.22.0_linux_arm64.tar.gz"
+      sha256 "3257603f1e0524f7ee72a9e98e26a81d065b4e0dfb5e72dfa2d57e039f2f5a8b"
       define_method(:install) do
         bin.install "firekeeper"
         bin.install_symlink "firekeeper" => "fk"
